@@ -625,7 +625,7 @@ SUBDIRS += vala
 endif
 
 if VIPER
-SUBDIRS += amiko1 amiko2 amiko4 amiko5 amiko6
+SUBDIRS += amiko1 amiko2 amiko4 amiko5 amiko6 amiko7
 endif
 
 if DINOBOT

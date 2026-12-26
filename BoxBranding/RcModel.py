@@ -33,6 +33,7 @@ class RcModel:
 			"MachineBuild_xp1000": "xp1000",
 			"alien5": "amiko3",
 			"alphatriple": "sab1",
+			"amikoa3": "amiko7",
 			"anadol4k": "anadol1",
 			"anadol4kcombo": "anadol1",
 			"anadol4kv2": "anadol1",

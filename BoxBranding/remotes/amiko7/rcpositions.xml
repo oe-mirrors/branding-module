@@ -1,0 +1,51 @@
+<rcs>
+	<rc id="2">
+		<button name="POWER" pos="39,15" />
+		<button name="MUTE" pos="122,17" />
+		<button name="MENU" pos="39,53" />
+		<button name="EXIT" pos="122,55" />
+		<button name="UP" pos="83,73" />
+		<button name="LEFT" pos="49,102" />
+		<button name="OK" pos="80,106" />
+		<button name="RIGHT" pos="113,106" />
+		<button name="DOWN" pos="85,137" />
+		<button name="BOUQUET-" pos="31,102" />
+		<button name="BOUQUET+" pos="130,112" />
+		<button name="REWIND" pos="38,160" />
+		<button name="HOME" pos="83,170" />
+		<button name="FASTFORWARD" pos="123,161" />
+		<button name="RED" pos="36,204" />
+		<button name="GREEN" pos="67,203" />
+		<button name="YELLOW" pos="98,203" />
+		<button name="BLUE" pos="126,205" />
+		<button name="VOL-" pos="36,236" />
+		<button name="VOL+" pos="126,237" />
+		<button name="EPG" pos="43,272" />
+		<button name="INFO" pos="83,272" />
+		<button name="SEARCH" pos="122,275" />
+		<button name="1" pos="43,307" />
+		<button name="2" pos="84,306" />
+		<button name="3" pos="122,309" />
+		<button name="4" pos="43,342" />
+		<button name="5" pos="84,341" />
+		<button name="6" pos="122,344" />
+		<button name="7" pos="44,377" />
+		<button name="8" pos="84,376" />
+		<button name="9" pos="122,378" />
+		<button name="RECORD" pos="43,411" />
+		<button name="0" pos="84,411" />
+		<button name="PLAYPAUSE" pos="122,412" />
+		<button name="STOP" pos="122,412" />
+		<button name="PLAY" pos="83,73" />
+		<button name="ARROWLEFT" pos="38,160" />
+		<button name="ARROWRIGHT" pos="123,161" />
+		<button name="TV" pos="122,55" />
+		<button name="RADIO" pos="84,411" />
+		<button name="PVR" pos="43,411" />
+		<button name="HELP" pos="39,53" />
+		<button name="TEXT" pos="43,272" />
+		<button name="AUDIO" pos="83,272" />
+		<button name="SUBTITLE" pos="122,275" />
+		<button name="SLEEP" pos="39,15" />
+	</rc>
+</rcs>

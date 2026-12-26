@@ -321,7 +321,7 @@ AM_CONDITIONAL(ROXXS, test `echo "$BOXTYPE" | cut -b 1-5` == "roxxs")
 AM_CONDITIONAL(MEDIAART, test `echo "$BOXTYPE" | cut -b 1-4` == "mart")
 AM_CONDITIONAL(NANO, test `echo "$BOXTYPE" | cut -b 1-4` == "nano")
 AM_CONDITIONAL(FORCE, test `echo "$BOXTYPE" | cut -b 1-5` == "force")
-AM_CONDITIONAL(VIPER, test `echo "$BOXTYPE" | cut -b 1-5` == "viper")
+AM_CONDITIONAL(VIPER, test `echo "$BOXTYPE" | cut -b 1-5` == "viper" -o "$BOXTYPE" == "amikoa3")
 AM_CONDITIONAL(WORLDVISION, test `echo "$BOXTYPE" | cut -b 1-11` == "worldvision")
 AM_CONDITIONAL(LUNIX, test `echo "$BOXTYPE" | cut -b 1-5` == "lunix")
 AM_CONDITIONAL(TIVIAR, test `echo "$BOXTYPE" | cut -b 1-6` == "tiviar")
@@ -552,6 +552,7 @@ BoxBranding/remotes/amiko3/Makefile
 BoxBranding/remotes/amiko4/Makefile
 BoxBranding/remotes/amiko5/Makefile
 BoxBranding/remotes/amiko6/Makefile
+BoxBranding/remotes/amiko7/Makefile
 BoxBranding/remotes/anadol1/Makefile
 BoxBranding/remotes/anadol2/Makefile
 BoxBranding/remotes/anadol3/Makefile
